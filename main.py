@@ -30,7 +30,6 @@ def roll_to_occupant(roll):
 #     roll = roll_dice()
 #     print(roll_to_occupant(roll), roll)
 
-
 # weighted_random_choice is copied code to understand what is happening
 def weighted_random_choice(items, weights):
   if len(items) != len(weights):
